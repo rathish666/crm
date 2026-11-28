@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Shop CRM",
+    "slug": "shop-crm",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.rysites.shopcrm",
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET"
+      ]
+    },
+    "orientation": "portrait",
+    "scheme": "shopcrm",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-splash-screen",
+      "expo-notifications",
+      "expo-audio",
+      "expo-image-picker",
+      "expo-file-system"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
